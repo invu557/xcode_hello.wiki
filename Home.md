@@ -35,3 +35,5 @@ GitHub를 이용한 연습 저장소의 위키입니다!
 [미생성된 문서](https://github.com/invu557/xcode_hello/wiki/미생성된문서)
 
 [[미생성된 문서]]
+
+[[여기|https://github.com/invu557/xcode_hello/wiki/미생성된문서]]
